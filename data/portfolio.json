@@ -84,6 +84,17 @@
       "link": "https://github.com/kentclarkrosales2006-art/Water-Refilling-Station",
       "type": "Database project"
     },
+     {
+      "title": "Water Refilling Station Project",
+      "description": "A database project for a water refilling station, organized as a student project to represent information needed by the business.",
+      "image": "images/project2.svg",
+      "alt": "Illustrative database interface graphic for a water refilling station project",
+      "technologies": [
+        "Database"
+      ],
+      "link": "https://github.com/kentclarkrosales2006-art/Water-Refilling-Station",
+      "type": "Database project"
+    },
     {
       "title": "Personal Portfolio Website",
       "description": "A JSON-driven portfolio website that presents my profile, skills, education, projects, and contact links. JavaScript fetches the JSON data and renders the content dynamically.",
