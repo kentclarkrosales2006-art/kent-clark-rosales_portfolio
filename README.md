@@ -47,4 +47,4 @@ Links
 - Calculator: https://github.com/kentclarkrosales2006-art/Calculator
 - Water Refilling Station Database: https://github.com/kentclarkrosales2006-art/Water-Refilling-Station
 - Portfolio repository: https://github.com/kentclarkrosales2006-art/kent-clark-rosales-portfolio
-- Live website: Add the GitHub Pages URL after deployment.
+- Live website: https://kentclarkrosales2006-art.github.io/kent-clark-rosales_portfolio/
