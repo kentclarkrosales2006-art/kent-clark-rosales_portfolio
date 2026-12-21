@@ -98,21 +98,7 @@
       ],
       "link": "https://github.com/kentclarkrosales2006-art/kent-clark-rosales-portfolio",
       "type": "Web development project"
-    },
-  {
-  "title": "JSON Demo Project",
-  "description": "A sample project demonstrating how JSON data dynamically updates my personal portfolio website.",
-  "image": "images/project3.svg",
-  "alt": "Preview of the JSON demonstration project",
-  "technologies": [
-    "HTML",
-    "CSS",
-    "JavaScript",
-    "JSON"
-  ],
-  "link": "https://github.com/kentclarkrosales2006-art",
-  "type": "Web development project"
-}
+    }
   ],
   "footer": {
     "identity": "Kent Clark Rosales",
