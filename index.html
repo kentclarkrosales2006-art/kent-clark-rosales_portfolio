@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal portfolio of Kent Clark Rosales, an Information Technology student.">
+  <title>Kent Clark Rosales | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Kent Clark Rosales home">KCR<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav">Menu</button>
+    <nav id="primaryNav" class="nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light and dark theme">☼</button>
+    </nav>
+  </header>
+  <main id="main">
+    <p id="loading" class="status" role="status">Loading portfolio…</p>
+    <p id="error" class="status error" role="alert" hidden>Portfolio data could not be loaded. Please refresh the page.</p>
+    <div id="portfolioContent" hidden>
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">HELLO, I'M</p>
+          <h1 id="heroName"></h1>
+          <h2 id="heroRole"></h2>
+          <p id="heroTagline" class="hero-tagline"></p>
+          <div class="hero-actions"><a class="button primary" href="#projects">Explore my work</a><a class="button secondary" href="#contact">Get in touch</a></div>
+        </div>
+        <div class="hero-photo-wrap"><img id="heroPhoto" class="hero-photo" src="" alt=""></div>
+      </section>
+      <section class="content-section section-wrap" id="about">
+        <p class="eyebrow">A LITTLE ABOUT ME</p><h2 class="section-title">About me</h2>
+        <p id="aboutText" class="about-text"></p><div id="interests" class="tag-list"></div>
+        <div class="goal-panel"><h3>My goal</h3><p id="goalText"></p></div>
+      </section>
+      <section class="content-section section-wrap" id="skills">
+        <p class="eyebrow">WHAT I'M LEARNING</p><h2 class="section-title">Skills</h2><div id="skillsGrid" class="skills-grid"></div>
+      </section>
+      <section class="content-section section-wrap" id="projects">
+        <p class="eyebrow">SELECTED WORK</p><h2 class="section-title">Projects</h2>
+        <div class="project-toolbar"><label for="projectSearch">Find a project</label><input id="projectSearch" type="search" placeholder="Search projects or technologies…"></div>
+        <div id="projectsGrid" class="projects-grid"></div><p id="noProjects" hidden>No projects match your search.</p>
+      </section>
+      <section class="content-section section-wrap" id="education">
+        <p class="eyebrow">MY BACKGROUND</p><h2 class="section-title">Education</h2><div id="educationList" class="education-list"></div>
+      </section>
+      <section class="content-section section-wrap contact-section" id="contact">
+        <p class="eyebrow">LET'S CONNECT</p><h2 class="section-title">Contact</h2><p>Find me through my profiles below.</p><div id="socialLinks" class="social-links"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><p id="footerText"></p><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
